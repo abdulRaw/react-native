@@ -1,6 +1,5 @@
-import { LinearGradient } from 'expo-linear-gradient';
 import React, { useRef, useState } from 'react';
-import { Animated, Platform, StyleSheet, TouchableOpacity, View } from 'react-native';
+import { Animated, Platform, StyleSheet, TouchableOpacity } from 'react-native';
 
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
@@ -30,14 +29,14 @@ export default function CounterScreen() {
         <ThemedView style={styles.container}>
 
             {/* Gradient background layers — absolutely positioned behind the content */}
-            <View style={StyleSheet.absoluteFill} pointerEvents="none">
+            {/* <View style={StyleSheet.absoluteFill} pointerEvents="none">
                 <Animated.View style={[StyleSheet.absoluteFill, { opacity: fade.interpolate({ inputRange: [0, 1], outputRange: [0, 1] }) }]}>
                     <LinearGradient colors={currentColors} style={StyleSheet.absoluteFill} />
                 </Animated.View>
                 <Animated.View style={[StyleSheet.absoluteFill, { opacity: fade.interpolate({ inputRange: [0, 1], outputRange: [1, 0] }) }]}>
                     <LinearGradient colors={prevColors} style={StyleSheet.absoluteFill} />
                 </Animated.View>
-            </View>
+            </View> */}
             <ThemedText type="title" style={styles.title}>
                 Counter
             </ThemedText>
