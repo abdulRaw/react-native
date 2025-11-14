@@ -1,0 +1,19 @@
+//What is JS
+//is it a runtime lang or complie time '
+//what is react native 
+//what is node js 
+//npm 
+================================================================================
+13-11-2025
+
+IN DEEP npm 
+HOW TO RUN YOUR projects 
+
+
+====================================================================================================
+13-11-2025
+how to START THE DEV SERVER 
+WHAT IS jAVASCRIPT
+what is typescript 
+git 
+diff npm and npx 
