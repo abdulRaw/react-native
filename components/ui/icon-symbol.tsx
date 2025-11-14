@@ -22,6 +22,8 @@ const MAPPING = {
   'chevron.right': 'mi:chevron-right',
   // use MaterialCommunityIcons 'counter' icon for the Counter tab
   counter: 'mc:counter',
+  // MaterialIcons for dashboard
+  'mi:bar-chart': 'mi:bar-chart',
 } as unknown as IconMapping;
 
 /**
