@@ -33,7 +33,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="counter"
         options={{
-          title: 'Counter',
+          title: 'Counters',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="counter" color={color} />,
         }}
       />
